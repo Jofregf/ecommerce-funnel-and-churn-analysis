@@ -36,7 +36,7 @@ Se hicieron las siguientes transformaciones:
 * Manejo de valores nulos en variables categoricas (category_code, brand)
 * Generación de un dataset limpio para análisis (events_clean.parquet)
 
-## 📈 Análisis realizados (en progreso)
+## 📈 Análisis realizados
 * Análisis exploratorio de datos (EDA)
 * Construcción del funnel de conversión (vista → carrito → compra)
 * Cálculo de métricas iniciales de conversión
